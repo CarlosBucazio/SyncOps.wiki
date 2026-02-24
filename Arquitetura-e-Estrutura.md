@@ -18,6 +18,7 @@ syncops/
 ├── docker-compose.yml      # Orquestração para ambiente local
 ├── LICENSE                 # Termos de licença do software
 ├── README.md               # Documentação rápida de entrada
+├── SECURITY.md               # Documentação sobre regra de segurança
 │
 ├── index.html              # Dashboard principal (Visão Geral)
 ├── manage.html             # Interface para Criar / Editar deploys
